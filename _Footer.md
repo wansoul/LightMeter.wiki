@@ -1,1 +1,0 @@
-This very simple app came to light as an exercise 
