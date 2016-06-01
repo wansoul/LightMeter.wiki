@@ -10,5 +10,4 @@ My group choose to use the device's light sensor and this is the result.
 
 It's very simple, just open the app an it gets the value registered by the light sensor and show the number in Luxes (or Lx) and give a tip on which kind of ambient the light condition is better for. The background image fades according to light level.
 
-### Light condition: 60 Lux
 ![LightMeter on device](https://dl.dropboxusercontent.com/u/9451043/LightMeter/mockup.png)
